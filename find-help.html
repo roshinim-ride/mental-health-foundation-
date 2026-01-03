@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Help - Mental Health Foundation</title>
+    <link rel="stylesheet" href="mini.css">
+    <style>
+        * {
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #1c2f42;
+            ;
+        }
+
+        .hero {
+            background: rgba(0, 0, 0, 0.08);
+            color: #1c2f42;
+            ;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .help {
+            max-width: 1200px;
+            margin: -40px auto 0;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(79, 72, 117, 0.17);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            max-width: 250px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            color: #1c2f42;
+            ;
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+
+        .card p {
+            margin-bottom: 15px;
+            color: #1c2f42;
+        }
+
+        .card ul {
+            list-style: none;
+            text-align: left;
+        }
+
+        .card li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            color: #1c2f42;
+            ;
+        }
+
+        .card li:before {
+            content: "📞 ";
+            margin-right: 10px;
+        }
+
+        .professional {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .content {
+            flex: 1;
+        }
+
+        .content h2 {
+            color: #1c2f42;
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+
+        .content p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        .image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .image img {
+            width: 100%;
+            max-width: 500px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .re {
+            background: linear-gradient(135deg, #d6d6d7 0%, #c8c6ca 100%);
+            color: #1c2f42;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .re h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+
+        .rgrid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .rcard {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.945);
+        }
+
+        .rcard h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header1">
+            <div class="samp1">
+                <button class="samp2" style="font-size: large;">☰ </button>
+                <div class="samp3">
+                    <a href="index.html">Mental Health Matter</a>
+                    <a href="find-help.html">Find Help</a>
+                    <a href="about-us.html">About Us</a>
+                    <a href="faq.html">FAQ</a>
+                    <a href="impact.html">Impact</a>
+                    <a href="media.html">Media</a>
+                    <a href="contact-us.html">Contact Us</a>
+                </div>
+            </div>
+            <img src="https://image.freepik.com/free-vector/mental-health-awareness-concept_23-2148514643.jpg"
+                alt="Health Image" width="70" height="50">
+            <div class="moto">
+                <h5>LIVE</h5>
+                <h5>LOVE</h5>
+                <h5>LAUGH</h5>
+            </div>
+            <div class="header2">
+                <div class="find">
+                    <input type="text" placeholder="Search..">
+                    <button type="submit">🔍</button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="hero">
+        <h1>Find Help</h1>
+        <p>Resources and Support for Mental Health</p>
+    </section>
+    <section class="help">
+        <div class="grid">
+            <div class="card">
+                <img src="https://i.etsystatic.com/34538190/r/il/ebea6a/5138850930/il_fullxfull.5138850930_34xv.jpg"
+                    alt="Helpline Support">
+                <h2>Helpline Numbers</h2>
+                <p>If you're in crisis or need immediate help, please contact:</p>
+                <ul>
+                    <li>National Suicide Prevention Lifeline: 988</li>
+                    <li>Crisis Text Line: Text HOME to 741741</li>
+                    <li>Local mental health services</li>
+                </ul>
+            </div>
+            <div class="card">
+                <img src="https://i.etsystatic.com/34538190/r/il/ebea6a/5138850930/il_fullxfull.5138850930_34xv.jpg"
+                    alt="Emergency Support">
+                <h2>Emergency Contacts</h2>
+                <p>24/7 support for mental health emergencies:</p>
+                <ul>
+                    <li>Emergency Services: 911</li>
+                    <li>Mental Health Crisis Line: 1-800-950-6264</li>
+                    <li>International Hotlines Available</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="professional">
+            <div class="content">
+                <h2>Find a Professional</h2>
+                <p>Search for licensed therapists, counselors, and psychiatrists in your area. Our platform connects you
+                    with qualified mental health professionals who can provide the support you need.</p>
+                <p>Resources: Psychology Today, BetterHelp, Talkspace - comprehensive directories of mental health
+                    professionals with verified credentials and patient reviews.</p>
+                <p>Take the first step towards better mental health by connecting with a professional who understands
+                    your needs and can guide you through your journey.</p>
+            </div>
+            <div class="image">
+                <img src="https://www.mentalhealth.org.uk/sites/default/files/styles/696w/public/2023-04/MHAW23-may-appeal-quote-image.jpg"
+                    alt="Mental Health Professional Support">
+            </div>
+        </div>
+    </section>
+
+    <section class="re">
+        <h2>Additional Resources</h2>
+        <div class="rgrid">
+            <div class="rcard">
+                <h3>Online Therapy</h3>
+                <p>Access professional therapy from the comfort of your home through secure online platforms.</p>
+            </div>
+            <div class="rcard">
+                <h3>Support Groups</h3>
+                <p>Connect with others who understand your experiences through local and online support communities.</p>
+            </div>
+            <div class="rcard">
+                <h3>Educational Resources</h3>
+                <p>Learn more about mental health through articles, videos, and evidence-based information.</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer1">
+            <div class="footer2">
+                <ul>
+                    <li><a class="title" href="mini.html">Mental Health Matters</a></li>
+                    <li class="link1"><a href="">Stress</a></li>
+                    <li class="link1"><a href="">Anxiety</a></li>
+                    <li class="link1"><a href="">Depression</a></li>
+                    <li class="link1"><a href="">Eating Disorders</a></li>
+                    <li class="link1"><a href="">Substance Abuse</a></li>
+                    <li class="link1"><a href="">OCD</a></li>
+                </ul>
+                <ul>
+                    <li><a class="title" href="find-help.html">Find Help</a></li>
+                    <li class="link1"><a href="">Helpline Numbers</a></li>
+                    <li class="link1"><a href="">Find a Professional</a></li>
+                    <li class="link1"><a href="">Stories of Hope</a></li>
+                </ul>
+                <ul>
+                    <li><a class="title" href="impact.html">Impact</a></li>
+                    <li class="link1"><a href="">Stories of Hope</a></li>
+                    <li class="link1"><a href="">Share your story</a></li>
+                    <li class="link1"><a href="">Awards & Recognitions</a></li>
+                </ul>
+                <ul>
+                    <li><a class="title" href="about-us.html">About Us</a></li>
+                    <li class="link1"><a href="">Our Mission</a></li>
+                    <li class="link1"><a href="">Our Vision</a></li>
+                    <li class="link1"><a href="">Our Values</a></li>
+                </ul>
+            </div>
+        </div>
+        <div id="footer3">
+            <p>© 2025 All rights reserved. The Live Love Laugh Foundation.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impact - Mental Health Foundation</title>
+    <link rel="stylesheet" href="mini.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #1c2f42;;
+            line-height: 1.6;
+        }
+
+        .he {
+            background: linear-gradient(135deg, #d9d9da 0%, #f9f8fa 100%);
+            color:  #1c2f42;;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .he h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .he p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 60px 20px;
+            background: white;
+            margin: -50px 20px 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .stat {
+            text-align: center;
+            padding: 30px;
+            margin: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            min-width: 200px;
+            border-left: 5px solid  #1c2f42;;
+        }
+
+        .number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #1c2f42;
+            margin-bottom: 10px;
+        }
+
+        .label {
+            font-size: 1rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .se {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .se h2 {
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .se h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: #d0d2da;
+            margin: 10px auto;
+        }
+
+        .iarea {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .alist {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .aitem {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid  #1c2f42;;
+        }
+
+        .idet {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .iit {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #28a745;
+        }
+
+        .camp{
+            background: linear-gradient(135deg, #f3eaf4 0%, #bcbbbb 100%);
+            color: #1c2f42;;
+            padding: 60px 20px;
+        }
+
+        .cam {
+            max-width: 800px;
+            margin: 0 auto 40px;
+            background: rgba(192, 190, 190, 0.918);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        
+
+        .cam h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .cstats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .castat {
+            text-align: center;
+            margin: 10px;
+        }
+
+        .castat .number1 {
+            font-size: 2rem;
+            font-weight: bold;
+            display: block;
+        }
+
+        .testsection {
+            background: white;
+            padding: 60px 20px;
+        }
+
+        .test {
+            max-width: 600px;
+            margin: 0 auto 30px;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #1c2f42;;
+            font-style: italic;
+        }
+
+        .testauthor {
+            text-align: right;
+            margin-top: 15px;
+            font-weight: bold;
+            color:  #1c2f42;;
+        }
+
+        .awardsection {
+            background: linear-gradient(135deg, #9d9e9f 0%, #f1eef5 100%);
+            color: #28292b;;
+            padding: 60px 20px;
+        }
+
+        .award {
+            max-width: 800px;
+            margin: 0 auto 30px;
+            background: rgba(255, 253, 253, 0.87);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header1">
+            <div class="samp1">
+                <button class="samp2" style="font-size: large;">☰ </button>
+                <div class="samp3">
+                    <a href="index.html">Mental Health Matter</a>
+                    <a href="find-help.html">Find Help</a>
+                    <a href="about-us.html">About Us</a>
+                    <a href="media.html">Media</a>
+                    <a href="contact-us.html">Contact Us</a>
+                    <a href="impact.html">Impact</a>
+                    <a href="faq.html">FAQ</a>
+                </div>
+            </div>
+            <img src="https://image.freepik.com/free-vector/mental-health-awareness-concept_23-2148514643.jpg"
+                alt="Health Image" width="70" height="50">
+            <div class="moto">
+                <h5>LIVE</h5>
+                <h5>LOVE</h5>
+                <h5>LAUGH</h5>
+            </div>
+            <div class="header2">
+                <div class="find">
+                    <input type="text" placeholder="Search..">
+                    <button type="submit">🔍</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="he">
+        <h1>IMPACT</h1>
+        <p>Since 2016 - Transforming Lives Through Mental Health Awareness</p>
+    </section>
+
+    <section class="stats">
+        <div class="stat">
+            <div class="number">21,931</div>
+            <div class="label">Persons with mental illness treated</div>
+        </div>
+        <div class="stat">
+            <div class="number">15</div>
+            <div class="label">Districts reached</div>
+        </div>
+        <div class="stat">
+            <div class="number">8</div>
+            <div class="label">States covered</div>
+        </div>
+    </section>
+
+    <section class="se">
+        <div class="iarea">
+            <h2>INTERVENTION AREAS</h2>
+            <div class="alist">
+                <div class="aitem">
+                    <strong>Karnataka</strong><br>
+                    Davangere, Mysore, Gulbarga, Bidar, Belagavi
+                </div>
+                <div class="aitem">
+                    <strong>Madhya Pradesh</strong><br>
+                    Chhindwara
+                </div>
+                <div class="aitem">
+                    <strong>Himachal Pradesh</strong><br>
+                    Kangra
+                </div>
+                <div class="aitem">
+                    <strong>Tamil Nadu</strong><br>
+                    Thiruvallur, Theni
+                </div>
+                <div class="aitem">
+                    <strong>Odisha</strong><br>
+                    Koraput, Puri, Cuttack
+                </div>
+                <div class="aitem">
+                    <strong>Kerala</strong><br>
+                    Idukki
+                </div>
+                <div class="aitem">
+                    <strong>Andhra Pradesh</strong><br>
+                    Kondapalli, Timapur
+                </div>
+            </div>
+        </div>
+
+        <div class="idet">
+            <h2>On Ground Impact</h2>
+            <div class="iit">
+                <strong>Access to treatment and medication:</strong> In Thiruvallur, 91.6% of identified PWMIs receive regular treatment and medication.
+            </div>
+            <div class="iit">
+                <strong>Community Mobilization:</strong> In Idukki, Kerala, 90% of community workers are actively engaged in the program.
+            </div>
+            <div class="iit">
+                <strong>Economic Upliftment:</strong> In Koraput, Odisha, 301 caregivers are earning INR 2500-3000 per month through livelihood opportunities.
+            </div>
+            <div class="it">
+                <strong>Counselling and Coping Skills:</strong> In Belgaum district, Karnataka, 600 PWMIs received personalised counselling.
+            </div>
+            <div class="it">
+                <strong>Awareness Initiatives:</strong> In Gulbarga, Karnataka, awareness campaigns engaged nearly 600 participants.
+            </div>
+        </div>
+    </section>
+
+    <section class="camp">
+        <h2>STORIES OF HOPE</h2>
+
+        <div class="cam">
+            <h3>DOBARA POOCHO CAMPAIGN - 2016</h3>
+            <p>India's first nationwide public awareness campaign on mental health that normalized conversations through digital, print, outdoor, radio and television mediums.</p>
+            <div class="cstats">
+                <div class="castat">
+                    <span class="number1">3M</span>
+                    <span>Views across social media</span>
+                </div>
+                <div class="castat">
+                    <span class="number1">198%</span>
+                    <span>Increase in media coverage</span>
+                </div>
+                <div class="castat">
+                    <span class="number1">7,86,000</span>
+                    <span>Conversations around depression</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cam">
+            <h3>NOT ASHAMED CAMPAIGN - 2018</h3>
+            <p>Campaign to increase awareness, de-stigmatize mental illness and encourage people to speak out and seek help.</p>
+            <div class="cstats">
+                <div class="castat">
+                    <span class="number1">96%</span>
+                    <span>People discussed with others</span>
+                </div>
+                <div class="castat">
+                    <span class="number1">56%</span>
+                    <span>Felt sense of freedom</span>
+                </div>
+                <div class="castat">
+                    <span class="number1">32%</span>
+                    <span>More sensitive towards depression</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testsection">
+        <h2>TESTIMONIALS</h2>
+        <div class="test">
+            "Thanks to Live Love Laugh Foundation, we created an ecosystem for persons with mental illness by creating mass awareness and reduced stigma at a community level."
+            <div class="testauthor">- Santhosha S, Senior Project Coordinator</div>
+        </div>
+        <div class="test">
+            "We have reduced stress burden and economic burden for carers. Due to this, many people with mental illness have stabilized and are involved in livelihood activities."
+            <div class="testauthor">- Program Manager, Vasantham Federation</div>
+        </div>
+    </section>
+
+    <section class="awardsection">
+        <h2>AWARDS & RECOGNITIONS</h2>
+        <div class="award">
+            <h3>SheSparks Award for Social Impact, 2024</h3>
+            <p>Our CEO was honored with the SheSparks Award for dedication to uplifting persons with mental illness and fostering community empowerment.</p>
+        </div>
+        <div class="award">
+            <h3>TIME100 Impact Award</h3>
+            <p>Recognized for transforming mental healthcare delivery model in rural areas.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer1">
+            <div class="footer2">
+                <ul>
+                    <li><a class="title" href="mini.html">Mental Health Matters</a></li>
+                    <li class="link1"><a href="">Stress</a></li>
+                    <li class="link1"><a href="">Anxiety</a></li>
+                    <li class="link1"><a href="">Depression</a></li>
+                    <li class="link1"><a href="">Eating Disorders</a></li>
+                    <li class="link1"><a href="">Substance Abuse</a></li>
+                    <li class="link1"><a href="">OCD</a></li>
+                </ul>
+                <ul>
+                    <li><a class="title" href="find-help.html">Find Help</a></li>
+                    <li class="link1"><a href="">Helpline Numbers</a></li>
+                    <li class="link1"><a href="">Find a Professional</a></li>
+                    <li class="link1"><a href="">Stories of Hope</a></li>
+                </ul>
+                <ul>
+                    <li ><a class="title" href="impact.html">Impact</a></li>
+                    <li class="link1"><a href="">Stories of Hope</a></li>
+                    <li class="link1"><a href="">Share your story</a></li>
+                    <li class="link1"><a href="">Awards & Recognitions</a></li>
+                </ul>
+                <ul >
+                    <li><a class="title" href="about-us.html">About Us</a></li>
+                    <li class="link1"><a href="">Our Mission</a></li>
+                    <li class="link1"><a href="">Our Vision</a></li>
+                    <li class="link1"><a href="">Our Values</a></li>
+                </ul>
+            </div>
+        </div>
+        <div id="footer3">
+            <p>© 2025 All rights reserved. The Live Love Laugh Foundation.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
